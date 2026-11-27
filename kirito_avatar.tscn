@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://kirito_avatar.gd" id="1_kirito_avatar"]
+[ext_resource type="PackedScene" path="res://kirito.fbx" id="2_kirito_fbx"]
+
+[node name="KiritoAvatar" type="Node3D"]
+script = ExtResource("1_kirito_avatar")
+
+[node name="KiritoModel" parent="." instance=ExtResource("2_kirito_fbx")]

@@ -1,0 +1,14 @@
+# Godot 4
+.godot/
+
+# Export configuration and generated export files
+export.cfg
+export_presets.cfg
+
+# Imported resource cache (Godot 3)
+.import/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
