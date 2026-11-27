@@ -70,4 +70,4 @@ tracker = &"left_hand"
 tracker = &"right_hand"
 
 [node name="KiritoAvatar" parent="XROrigin3D" unique_id=352727878 instance=ExtResource("2_kirito_avatar")]
-transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+transform = Transform3D(0.023, 0, 0, 0, 0.023, 0, 0, 0, 0.023, 0, 0, 0)
